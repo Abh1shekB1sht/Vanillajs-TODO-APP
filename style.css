@@ -1,0 +1,242 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap");
+
+body {
+  margin: 0;
+  font-family: "Roboto Mono", "Gill Sans", "Gill Sans MT", Calibri,
+    "Trebuchet MS", sans-serif;
+  background-color: oklch(55.2% 0.016 285.938);
+}
+
+.main-header {
+  margin-top: 1rem;
+}
+
+.header {
+  color: #ffffff;
+  background-color: oklch(26.9% 0 0);
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0.8rem;
+  border-bottom: 1px solid white;
+  border-radius: 0.5rem 0.5rem 0 0;
+}
+
+.heading-1 {
+  position: relative;
+  width: fit-content;
+  margin: 0 auto;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.heading-1::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 15px;
+  height: 3px;
+  background-color: oklch(81% 0.117 11.638);
+  animation: run-underline infinite 5s;
+}
+
+@keyframes run-underline {
+  0% {
+    left: 0;
+  }
+  50% {
+    left: 100%;
+  }
+  100% {
+    left: 0;
+  }
+}
+
+hr {
+  margin: 1rem;
+  border: 1px solid oklch(87% 0 0);
+}
+
+.lower-header {
+  margin: 0 1.2rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.day-date-announcer {
+  color: oklch(55.2% 0.016 285.938);
+}
+
+.date-announcer {
+  font-weight: 400;
+}
+
+.month-announcer {
+  font-size: 18px;
+  font-weight: 300;
+  color: oklch(92.2% 0 0);
+}
+
+.task-button {
+  position: relative;
+  height: 100%;
+}
+
+.total-task {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.add-task {
+  position: absolute;
+  padding: 1.2rem;
+  bottom: -95px;
+  color: white;
+  background-color: oklch(20.8% 0.042 265.755);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 300ms ease-in;
+}
+
+.add-task:hover {
+  box-shadow: 0 0 2px 1px #ffffff;
+}
+
+.task-divider {
+  position: absolute;
+  bottom: -10px;
+  width: calc(100%);
+  margin: 0.5rem auto;
+  border: 0.5px solid oklch(44.4% 0.011 73.639);
+}
+
+.main-container {
+  margin: 0 auto;
+  max-width: 800px;
+  padding: 0.8rem;
+  color: oklch(87% 0 0);
+  background-color: oklch(26.9% 0 0);
+}
+
+.section-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+  margin-left: 10px;
+  max-height: 80px;
+}
+
+#todo-check {
+  margin-right: 1rem;
+  border: none;
+  outline: none;
+  accent-color: oklch(43.9% 0 0);
+}
+
+.todo-task {
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.section-container p.creation-time {
+  position: absolute;
+  right: 10px;
+}
+
+.footer-container {
+  width: 100%;
+  color: white;
+  position: absolute;
+  font-size: 20px;
+  font-weight: 300;
+  bottom: 0;
+}
+
+.copyright {
+  text-align: center;
+}
+
+.input-form {
+  background-color: oklch(26.9% 0 0);
+  max-width: calc(800px + 1.5rem);
+  margin: 0 auto;
+  height: 110px;
+  position: relative;
+}
+
+.input-heading {
+  margin-top: 0.2rem;
+  text-align: center;
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 400;
+  text-decoration: underline;
+}
+
+.todo-input {
+  color: #ffffff;
+  border: none;
+  padding: 0.2rem 1rem;
+  width: 80%;
+  margin: 0.2rem 1rem;
+  background-color: oklch(14.5% 0 0);
+  border-radius: 0.2rem;
+  outline: none;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.submit-btn {
+  position: absolute;
+  border: none;
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+  border-radius: 0.2rem;
+  font-size: 18px;
+  font-weight: 400;
+  background-color: oklch(72.3% 0.219 149.579);
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  transition: 0.2s ease-in;
+}
+
+.submit-btn:hover {
+  background-color: oklch(64.8% 0.2 131.684);
+}
+
+.cancel-btn {
+  position: absolute;
+  border: none;
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+  border-radius: 0.2rem;
+  font-size: 18px;
+  font-weight: 400;
+  background-color: oklch(57.7% 0.245 27.325);
+  bottom: 10px;
+  right: 10px;
+  cursor: pointer;
+  transition: 0.2s ease-in;
+}
+
+.cancel-btn:hover {
+  background-color: oklch(50.5% 0.213 27.518);
+}
+
+.remove-display {
+  display: none;
+}
+
+.edit-input {
+  width: 100%;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  background-color: black;
+  padding: 0.5rem 1rem;
+  margin: 0.8rem;
+  font-size: 20px;
+  font-weight: 400;
+}
