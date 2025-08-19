@@ -2,6 +2,12 @@
 
 A modern, responsive TODO list application built with vanilla HTML, CSS, and JavaScript. This project features a clean, dark-themed interface with dynamic task management capabilities.
 
+## 🌐 Live Demo
+
+**[View Live Application](https://vanillajstodoapp.netlify.app/)**
+
+Experience the TODO list in action with the deployed version on Netlify.
+
 ## 🚀 Features
 
 ### Core Functionality
